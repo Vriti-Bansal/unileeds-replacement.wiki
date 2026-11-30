@@ -8,8 +8,8 @@ Check-in rules (from the current app): QR check-in is open from 5 minutes before
 |---|---|---|---|
 | US1 | Web check-in from the timetable | Hana | Must |
 | US2 | Instant check-in confirmation | Hana | Must |
-| US3 | Module names on the timetable | Mira | Must |
-| US4 | Attended or missed, with module name | Hana | Should |
+| US3 | Attended or missed, with module name | Hana | Must |
+| US4 | Module names on the timetable | Mira | Should |
 | US5 | Next class on the home screen | Hana | Should |
 | US6 | Changed classes stand out | Mira | Should |
 | US7 | Weekly attendance total | Hana | Could |
