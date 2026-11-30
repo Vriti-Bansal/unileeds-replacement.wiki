@@ -33,7 +33,7 @@ Acceptance criteria:
 3. Given it is after 11 pm on the day of the class, when I view that class, then check-in is closed and I'm told the deadline has passed.
 4. Given a class starts more than 5 minutes from now, when I view it, then check-in isn't open yet.
 
-### H2: Instant check-in confirmation
+### US2: Instant check-in confirmation
 
 As a student who isn't sure her check-in worked, I want to see my check-in confirmed straight away, so that I know my attendance was recorded without refreshing the app.
 
@@ -45,7 +45,7 @@ Acceptance criteria:
 2. Given I have already checked in to a class, when I try to check in again, then I'm told I've already checked in and nothing changes.
 3. Given my check-in couldn't be saved, when I submit, then I see a message saying it didn't work and to try again.
 
-### M1: Module names on the timetable
+### US3: Module names on the timetable
 
 As a student who finds module codes confusing, I want my timetable to show module names, so that I know what each class is without looking the code up.
 
@@ -60,7 +60,7 @@ Acceptance criteria:
 
 ## Should
 
-### H3: Attended or missed, with module name
+### US4: Attended or missed, with module name
 
 As a student who forgets which classes she went to, I want past classes marked as attended or missed with the module name, so that I know exactly which sessions I need to catch up on.
 
@@ -72,7 +72,7 @@ Acceptance criteria:
 2. Given a class has ended and I didn't check in by 11 pm, when I view my attendance, then it shows "Missed".
 3. Given a class hasn't happened yet, when I view my attendance, then it isn't marked either way.
 
-### H6: Next class on the home screen
+### US5: Next class on the home screen
 
 As a student who opens the app mainly to check in, I want my next class and its check-in on the home screen, so that I can check in without going through menus.
 
@@ -84,7 +84,7 @@ Acceptance criteria:
 2. Given check-in for that class is open, when I'm on the home screen, then I can check in from there.
 3. Given I have no more classes today, when I open the app, then I'm told I have no more classes today.
 
-### M2: Changed classes stand out
+### US6: Changed classes stand out
 
 As a student who walks to campus, I want changed classes to stand out on my timetable, so that I notice a new time or room before I set off.
 
@@ -97,19 +97,19 @@ Acceptance criteria:
 
 ## Could
 
-### H4: Weekly attendance total
+### US7: Weekly attendance total
 
 As a student keeping track of her attendance, I want to see how many of this week's classes I've attended, so that I can tell at a glance whether I'm keeping up.
 
 Priority: C · Size: TBC · Evidence: interviews ("if 6 classes in a week, how many did I attend")
 
-### M3: Building access information
+### US8: Building access information
 
 As a student going to an unfamiliar building, I want to see its entrances, opening hours and whether it needs a key card, so that I don't arrive at a locked or wrong door.
 
 Priority: C · Size: TBC · Evidence: interviews
 
-### M5: Class type in words
+### US9: Class type in words
 
 As a student reading her timetable, I want each class labelled as a lecture, lab or tutorial in words, so that I don't have to guess what the colour bars mean.
 
