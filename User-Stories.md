@@ -117,19 +117,19 @@ Priority: C · Size: TBC · Evidence: current timetable uses coloured bars with 
 
 ## Won't (this time)
 
-### H5: Scan the QR code in the app
+### US10: Scan the QR code in the app
 
 As a student checking in at the start or end of class, I want to scan the class QR code inside the app, so that I don't have to switch to another app to check in.
 
 Priority: W · Reason: using the phone camera to scan QR codes is too complex for this project.
 
-### H7: Stay signed in
+### US11: Stay signed in
 
 As a student who checks in several times a day, I want to stay signed in on my phone, so that I don't have to log in again every time I need to check in.
 
 Priority: W · Evidence: interviews (the app constantly signs users out) · Reason: the brief doesn't require a login system, so the prototype has none.
 
-### M4: Timetable without Wi-Fi
+### US12: Timetable without Wi-Fi
 
 As a student without Wi-Fi on the way in, I want to see my timetable offline, so that I can still check where I'm going.
 
