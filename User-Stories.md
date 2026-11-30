@@ -111,7 +111,7 @@ Priority: C · Size: TBC · Evidence: interviews
 
 ### US9: Class type in words
 
-As a student reading her timetable, I want each class labelled as a lecture, lab or tutorial in words, so that I don't have to guess what the colour bars mean.
+As a student reading her timetable, I want each class labelled as a lecture, lab or tutorial in words, so that I don't have to guess what the colour bars mean.(This os wrong it does show wether its a lecture or lab or whatever)
 
 Priority: C · Size: TBC · Evidence: current timetable uses coloured bars with no key
 
@@ -125,7 +125,7 @@ Priority: W · Reason: using the phone camera to scan QR codes is too complex fo
 
 ### US11: Stay signed in
 
-As a student who checks in several times a day, I want to stay signed in on my phone, so that I don't have to log in again every time I need to check in.
+As a student who checks in several times a day, I want to stay signed in on my phone, so that I don't have to log in again every time I need to check in.(it doesmt log out multiples times a day, but its frequesnt enough thats its a probelm for everyone)
 
 Priority: W · Evidence: interviews (the app constantly signs users out) · Reason: the brief doesn't require a login system, so the prototype has none.
 
