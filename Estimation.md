@@ -1,6 +1,6 @@
 ## Estimation
 
-We used T-shirt estimation (XS, S, M, L, XL). Size combines effort, complexity and uncertainty, not time. Each of us picked a size on our own, we revealed together, and we discussed until we agreed.
+We used T-shirt estimation (XS, S, M, L, XL). Size combines effort, complexity and uncertainty. Each of us picked a size on our own, we revealed together, and we discussed until we agreed.
 
 Reference story (S): US2 Instant check-in confirmation. It is the smallest and best understood Must story.
 
