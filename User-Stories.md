@@ -119,7 +119,7 @@ Priority: C · Size: TBC · Evidence: current timetable uses coloured bars with 
 
 ### US10: Scan the QR code in the app
 
-As a student checking in at the start or end of class, I want to scan the class QR code inside the app, so that I don't have to switch to another app to check in.
+As a student checking in at the start or end of class, I want to scan the class QR code inside the app, so that I don't have to switch to another app to check in. This is wrong, cause the OR is scanned in the app itself.
 
 Priority: W · Reason: using the phone camera to scan QR codes is too complex for this project.
 
