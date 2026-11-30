@@ -45,7 +45,21 @@ Acceptance criteria:
 2. Given I have already checked in to a class, when I try to check in again, then I'm told I've already checked in and nothing changes.
 3. Given my check-in couldn't be saved, when I submit, then I see a message saying it didn't work and to try again.
 
-### US3: Module names on the timetable
+### US3: Attended or missed, with module name
+
+As a student who forgets which classes she went to, I want past classes marked as attended or missed with the module name, so that I know exactly which sessions I need to catch up on.
+
+Priority: S · Size: TBC · Evidence: interviews; current check-in history shows only the room, and never shows missed classes
+
+Acceptance criteria:
+
+1. Given a class has ended and I checked in, when I view my attendance, then it shows the module name, class type and "Attended".
+2. Given a class has ended and I didn't check in by 11 pm, when I view my attendance, then it shows "Missed".
+3. Given a class hasn't happened yet, when I view my attendance, then it isn't marked either way.
+
+## Should
+
+### US4: Module names on the timetable
 
 As a student who finds module codes confusing, I want my timetable to show module names, so that I know what each class is without looking the code up.
 
@@ -57,20 +71,6 @@ Acceptance criteria:
 2. Given a class has no module name recorded, when I view it, then its module code is shown instead.
 3. Given a day has no classes, when I view the week, then that day says there are no classes.
 4. Given a class has a long module or room name, when I view my timetable, then the full name is readable without being cut off.
-
-## Should
-
-### US4: Attended or missed, with module name
-
-As a student who forgets which classes she went to, I want past classes marked as attended or missed with the module name, so that I know exactly which sessions I need to catch up on.
-
-Priority: S · Size: TBC · Evidence: interviews; current check-in history shows only the room, and never shows missed classes
-
-Acceptance criteria:
-
-1. Given a class has ended and I checked in, when I view my attendance, then it shows the module name, class type and "Attended".
-2. Given a class has ended and I didn't check in by 11 pm, when I view my attendance, then it shows "Missed".
-3. Given a class hasn't happened yet, when I view my attendance, then it isn't marked either way.
 
 ### US5: Next class on the home screen
 
