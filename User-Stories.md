@@ -49,7 +49,7 @@ Acceptance criteria:
 
 As a student who forgets which classes she went to, I want past classes marked as attended or missed with the module name, so that I know exactly which sessions I need to catch up on.
 
-Priority: S · Size: TBC · Evidence: interviews; current check-in history shows only the room, and never shows missed classes
+Priority: M · Size: TBC · Evidence: interviews; current check-in history shows only the room, and never shows missed classes
 
 Acceptance criteria:
 
@@ -63,7 +63,7 @@ Acceptance criteria:
 
 As a student who finds module codes confusing, I want my timetable to show module names, so that I know what each class is without looking the code up.
 
-Priority: M · Size: TBC · Evidence: interviews; current timetable shows "COMP285001 - COMP285001/LEC 2/01 <16>" with no module name
+Priority: S · Size: TBC · Evidence: interviews; current timetable shows "COMP285001 - COMP285001/LEC 2/01 <16>" with no module name
 
 Acceptance criteria:
 
