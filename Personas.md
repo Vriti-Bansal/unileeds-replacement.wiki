@@ -60,20 +60,20 @@ Mira is a second-year Psychology student who walks to uni. She uses the app for 
 
 ### 2. Goals
 
-- Understand my timetable at a glance
-- Know when a class has been changed
-- Know how to get into a building: which entrance, until what time, and whether I need a key card
+- Know which module each class is at a glance, without having to tap on the code or remember which code is which
+- See on my timetable when a class has changed, and what it changed from and to
+- Know if a building is open, which entrance I can use, and whether I need a key card to get in
 
 ### 3. Why it matters
 
-- She doesn't have to work out which module a code refers to
-- She finds out about a change before she walks in (Assumed)
-- She doesn't arrive at a locked door or the wrong entrance
+- She doesn't have to remember which code belongs to which module
+- She doesn't have to rely on Outlook emails to find out about a change.
+- Buildings like Psychology have several entrances and exits, some key-card only and some exit-only, so she doesn't end up at a door she can't get through
 
 ### 4. Pain points
 
-- The timetable layout is hard to read and shows module codes rather than names
-- She isn't notified when her timetable changes
+- The timetable shows module codes, and she has to tap on each one to see which module it is
+- She isn't notified when her timetable changes, and mostly finds out from Outlook
 - Without Wi-Fi she can't see her timetable at all
 
 ### 5. Context of use
