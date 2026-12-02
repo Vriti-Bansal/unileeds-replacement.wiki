@@ -50,7 +50,7 @@ Hana is a second-year Business Economics student who lives on campus. She opens 
 
 ## Persona 2: Mira
 
-Role in relation to the system: Second-year undergraduate who uses the uni app to check her timetable and find where her classes are
+Role in relation to the system: Second-year undergraduate who uses the uni-leeds app to check her timetable and find where her classes are
 
 Source of information: ☒ Interview ☐ Survey ☐ Observation ☒ Assumed (marked below)
 
